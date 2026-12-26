@@ -1,0 +1,229 @@
+{
+ "slug": "mekala-dental-sivakasi",
+ "name": "Mekala Dental and Implant Centre",
+ "short_name": "Mekala Dental",
+ "brand_mark": "M",
+ "tagline": "Dental & Implant Centre · Sivakasi",
+ "city": "Sivakasi",
+ "area": "PKN Road, Solai Colony",
+ "state": "Tamil Nadu",
+ "pincode": "626189",
+ "address": "1286, PKN Road, near Rathna Vilas bus stop, next to Hotel Thiraviyam, Solai Colony, Senayapuram Colony, Sivakasi, Tamil Nadu 626189",
+ "landmark": "Near Rathna Vilas bus stop, next to Hotel Thiraviyam, PKN Road.",
+ "phone_display": "097904 45800",
+ "phone_tel": "+919790445800",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 825,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Mekala+Dental+and+Implant+Centre+Sivakasi",
+ "maps_embed": null,
+ "site_url": "https://mekala-dental-sivakasi.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Saturday",
+   "time": "9:00 AM – 2:00 PM, 5:00 – 9:30 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "10:00 AM – 2:00 PM"
+  }
+ ],
+ "hours_summary": "Mon–Sat 9 AM–2 PM & 5–9:30 PM · Sun 10 AM–2 PM",
+ "open_hours": {
+  "1": [
+   [
+    9,
+    14
+   ],
+   [
+    17,
+    21.5
+   ]
+  ],
+  "2": [
+   [
+    9,
+    14
+   ],
+   [
+    17,
+    21.5
+   ]
+  ],
+  "3": [
+   [
+    9,
+    14
+   ],
+   [
+    17,
+    21.5
+   ]
+  ],
+  "4": [
+   [
+    9,
+    14
+   ],
+   [
+    17,
+    21.5
+   ]
+  ],
+  "5": [
+   [
+    9,
+    14
+   ],
+   [
+    17,
+    21.5
+   ]
+  ],
+  "6": [
+   [
+    9,
+    14
+   ],
+   [
+    17,
+    21.5
+   ]
+  ],
+  "0": [
+   [
+    10,
+    14
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. S. V. Haymanth",
+  "role": "Founder & Oral and Maxillofacial Surgeon",
+  "qualifications": "BDS, MDS (Oral & Maxillofacial Surgery), Diploma in Implantology",
+  "bio": [
+   "Dr. S. V. Haymanth founded Mekala Dental and Implant Centre in Sivakasi in 2019 and leads its surgical and implant work. Patients repeatedly mention his calm, smiling approach and the time he takes to explain each step before treatment begins.",
+   "He is joined at the centre by Dr. Deeptha Mathi. Together the team focuses on dental implants, invisible aligners and complete restoration of missing or damaged teeth, supported by in-house digital imaging including an advanced OPG centre."
+  ],
+  "focus": [
+   "Dental Implants",
+   "Oral & Maxillofacial Surgery",
+   "Invisible Aligners",
+   "Full-Mouth Rehabilitation"
+  ]
+ },
+ "languages": [
+  "Tamil",
+  "English"
+ ],
+ "services_listed": [
+  "dental-implants",
+  "root-canal",
+  "braces-aligners",
+  "crowns-bridges",
+  "dentures",
+  "oral-surgery"
+ ],
+ "facilities": [
+  "Advanced OPG (orthopantomogram) centre",
+  "In-house digital imaging",
+  "Appointment recommended"
+ ],
+ "consult_fee": null,
+ "accent": {
+  "accent": "#0e7490",
+  "accent_d": "#155e75",
+  "accent_soft": "#e0f2f7",
+  "ink": "#082f3a",
+  "ink_2": "#0c4250",
+  "glow": "rgba(14,116,144,.22)"
+ },
+ "copy": {
+  "hero_lines": [
+   "Implant-led dentistry in *Sivakasi*",
+   "planned around your smile"
+  ],
+  "hero_sub": "On PKN Road near Rathna Vilas bus stop, Mekala Dental and Implant Centre combines specialist implant surgery, invisible aligners and in-house OPG imaging — with every option explained clearly before you decide.",
+  "why_intro": "A specialist-led centre where surgery, imaging and restoration happen under one roof in Sivakasi.",
+  "why_points": [
+   [
+    "Specialist surgeon in-house",
+    "Implants and oral surgery are led by an MDS oral and maxillofacial surgeon, not referred out."
+   ],
+   [
+    "In-house OPG imaging",
+    "An advanced orthopantomogram centre on site means diagnosis and planning start with a complete picture of your jaws."
+   ],
+   [
+    "Aligners and implants together",
+    "From invisible aligners to full-mouth implant rehabilitation, straightening and replacement are planned as one smile."
+   ],
+   [
+    "Explained before it begins",
+    "Patients highlight clear explanations and a relaxed, unhurried approach at every visit."
+   ]
+  ],
+  "about_intro": "Mekala Dental and Implant Centre has served Sivakasi from PKN Road since 2019.",
+  "about_paras": [
+   "Founded on 8 July 2019, the centre was built around a simple idea: Sivakasi patients should not have to travel to a metro city for specialist implant and surgical care. The clinic brings together implantology, oral and maxillofacial surgery, invisible aligners and restorative dentistry in one practice.",
+   "With in-house digital technologies and an advanced OPG centre, treatment is planned from complete imaging rather than guesswork — whether that is a single implant, a zirconia crown, BPS dentures or a full-mouth rehabilitation."
+  ],
+  "doctor_intro": "Dr. Haymanth's surgical training and Dr. Deeptha Mathi's restorative care give the centre both depth and continuity.",
+  "journey_intro": "From your first OPG scan to the final crown, each stage is explained in plain language before it happens.",
+  "reviews_intro": "Rated 5.0 across 825 reviews, with patients praising painless implants and clear explanations.",
+  "location_note": "Find us at 1286, PKN Road, near the Rathna Vilas bus stop and next to Hotel Thiraviyam in Solai Colony, Sivakasi.",
+  "footer_about": "Mekala Dental and Implant Centre — specialist implants, aligners and oral surgery on PKN Road, Sivakasi.",
+  "cta_title": "Thinking about an implant? Start with a scan and a straight answer.",
+  "cta_sub": "Call 097904 45800 to book a consultation at our PKN Road centre.",
+  "seo_title": "Mekala Dental and Implant Centre, Sivakasi — Implants, Aligners & Oral Surgery | 097904 45800",
+  "seo_desc": "Mekala Dental and Implant Centre, PKN Road, Sivakasi. MDS-led dental implants, invisible aligners, OPG imaging and oral surgery. Rated 5.0 (825 reviews). Call 097904 45800."
+ },
+ "reviews": [],
+ "faqs": [
+  [
+   "Where exactly is Mekala Dental and Implant Centre?",
+   "We are at 1286, PKN Road, near the Rathna Vilas bus stop, next to Hotel Thiraviyam, Solai Colony, Sivakasi 626189."
+  ],
+  [
+   "Who will do my implant surgery?",
+   "Implant and surgical treatment is led by our founder, Dr. S. V. Haymanth, BDS, MDS in Oral & Maxillofacial Surgery with a Diploma in Implantology."
+  ],
+  [
+   "Do you have X-ray facilities in the clinic?",
+   "Yes. The centre includes an advanced OPG (orthopantomogram) facility, so full-jaw imaging for implant planning is done in-house."
+  ],
+  [
+   "Do you offer invisible aligners?",
+   "Yes, invisible aligner treatment is one of the centre's focus areas alongside implants and teeth restoration. Call us to check suitability for your case."
+  ],
+  [
+   "What are your clinic hours?",
+   "Monday to Saturday, 9 AM–2 PM and 5–9:30 PM. Sunday, 10 AM–2 PM. Appointments are recommended — call 097904 45800."
+  ],
+  [
+   "How much will my treatment cost?",
+   "Costs depend on your scan findings and the plan you choose. We explain the full estimate before treatment; please call 097904 45800 for guidance."
+  ]
+ ],
+ "images": {
+  "hero": "real-01.jpg",
+  "about": "real-02.jpg",
+  "doctor": "real-01.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "real-02.jpg",
+   "real-03.jpg",
+   "real-04.jpg",
+   "real-05.jpg",
+   "10896051.jpg",
+   "305568.jpg",
+   "3762408.jpg",
+   "3845125.jpg",
+   "3845189.jpg",
+   "3845548.jpg",
+   "3845624.jpg"
+  ]
+ }
+}
